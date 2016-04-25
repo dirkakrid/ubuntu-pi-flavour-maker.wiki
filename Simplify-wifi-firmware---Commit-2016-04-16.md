@@ -1,13 +1,14 @@
-Diffstat
+Simplify wifi firmware
+
+	Diffstat
 
 	-rwxr-xr-x	build-image.sh	7	
 	-rw-r--r--	firmware/brcmfmac43430-sdio.bin (renamed from lib/firmware/brcm/brcmfmac43430-sdio.bin)	bin	368957 -> 368957 bytes
 	-rw-r--r--	firmware/brcmfmac43430-sdio.txt (renamed from lib/firmware/brcm/brcmfmac43430-sdio.txt)	0	
 
-3 files changed, 3 insertions, 4 deletions
+	3 files changed, 3 insertions, 4 deletions
 
-diff --git a/build-image.sh b/build-image.sh
-
+	diff --git a/build-image.sh b/build-image.sh
 
 
 	--- a/build-image.sh
@@ -28,15 +29,15 @@ diff --git a/build-image.sh b/build-image.sh
 	     if [ "${FLAVOUR}" != "ubuntu-minimal" ] && [ "${FLAVOUR}" != "ubuntu-standard" ]; then
 	         # Install fbturbo drivers on non composited desktop OS
 
-diff --git a/lib/firmware/brcm/brcmfmac43430-sdio.bin b/firmware/brcmfmac43430-sdio.bin
+	diff --git a/lib/firmware/brcm/brcmfmac43430-sdio.bin b/firmware/brcmfmac43430-sdio.bin
 
 
---- a/lib/firmware/brcm/brcmfmac43430-sdio.bin
-+++ b/firmware/brcmfmac43430-sdio.bin
+	--- a/lib/firmware/brcm/brcmfmac43430-sdio.bin
+	+++ b/firmware/brcmfmac43430-sdio.bin
 
-Binary files differ
+	Binary files differ
 
-diff --git a/lib/firmware/brcm/brcmfmac43430-sdio.txt b/firmware/brcmfmac43430-sdio.txt
+	diff --git a/lib/firmware/brcm/brcmfmac43430-sdio.txt b/firmware/brcmfmac43430-sdio.txt
 
 
 	--- a/lib/firmware/brcm/brcmfmac43430-sdio.txt
