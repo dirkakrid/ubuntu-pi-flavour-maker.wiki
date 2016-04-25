@@ -28,5 +28,5 @@ index 84ab5b0..84ab5b0 100644
 Binary files differ
 diff --git a/lib/firmware/brcm/brcmfmac43430-sdio.txt b/firmware/brcmfmac43430-sdio.txt
 index ea4f648..ea4f648 100644
---- a/lib/firmware/brcm/brcmfmac43430-sdio.txt
-+++ b/firmware/brcmfmac43430-sdio.txt
+`--- a/lib/firmware/brcm/brcmfmac43430-sdio.txt`
+`+++ b/firmware/brcmfmac43430-sdio.txt`
